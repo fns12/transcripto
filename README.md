@@ -14,12 +14,7 @@ A simple Streamlit app that transcribes videos into text using OpenAI’s **Whis
 ## 🎬 Demo  
 
 
-
-
 ![Demo](assets/demo.gif)
-
-
-
 
 
 ---
