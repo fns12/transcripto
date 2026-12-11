@@ -8,14 +8,11 @@ A simple Streamlit app that transcribes videos into text using OpenAI’s **Whis
 
 🌐 **[Live Demo on Streamlit Cloud](https://transcripto12.streamlit.app/)**
 
-
 ---
 
-## 🎬 Demo  
-
+## 🎬 Demo
 
 ![Demo](assets/demo.gif)
-
 
 ---
 
@@ -34,7 +31,7 @@ A simple Streamlit app that transcribes videos into text using OpenAI’s **Whis
 
 ---
 
-## 📸 Screenshots & Demo
+## 📸 Screenshots
 
 ### 🔹 Uploading a Video
 
@@ -47,8 +44,6 @@ A simple Streamlit app that transcribes videos into text using OpenAI’s **Whis
 ### 🔹 Download Options
 
 ![Download Demo](assets/download.png)
-
-*(You can also add a short **GIF demo** made with [ScreenToGif](https://www.screentogif.com/) or [OBS Studio](https://obsproject.com/) for better presentation.)*
 
 ---
 
@@ -73,9 +68,9 @@ transcripto/
 1. Open the app 👉 [Live Demo](https://transcripto12.streamlit.app/)
 2. Upload your video file
 3. Select a Whisper model size (`tiny` → `large`)
-   🔧 Tip: Use tiny or small for quick tests. Use medium or large for higher accuracy (but requires more time/memory).
-5. Wait for transcription to finish
-6. Download your transcript in `.txt`, `.docx`, or `.pdf`
+   🔧 Tip: Use `tiny` or `small` for quick tests. Use `medium` or `large` for higher accuracy (but they need more time/memory).
+4. Wait for transcription to finish
+5. Download your transcript in `.txt`, `.docx`, or `.pdf`
 
 ---
 
@@ -104,10 +99,16 @@ pip install -r requirements.txt
 
 #### 4. Install ffmpeg
 
-* **Linux/macOS**
+* **Linux**
 
   ```bash
   sudo apt-get install ffmpeg
+  ```
+
+* **macOS**
+
+  ```bash
+  brew install ffmpeg
   ```
 
 * **Windows** → Download from [ffmpeg.org](https://ffmpeg.org/download.html) and add to **PATH**
@@ -150,21 +151,4 @@ This app is deployed on **Streamlit Cloud**:
 
 ## 📜 License
 
-MIT License — Free to use and modify.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+MIT License. Free to use and modify.
